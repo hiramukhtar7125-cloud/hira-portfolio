@@ -42,10 +42,10 @@ footer{background:#222;color:white;padding:20px;text-align:center}
 <section id="contact">
 <h2>Contact Me</h2>
 <p>GitHub: <a href="https://github.com/hiramukhtar7125-cloud" target="_blank">github.com/hiramukhtar7125-cloud</a></p>
-<form onsubmit="sendMessage(event)">
-<input type="text" id="name" placeholder="Your Name" required><br>
-<input type="email" placeholder="Your Email" required><br>
-<textarea placeholder="Your Message" required></textarea><br>
+<form action="https://formspree.io/f/mnpvlbgo" method="POST">
+<input type="text" name="name" placeholder="Your Name" required><br>
+<input type="email" name="email" placeholder="Your Email" required><br>
+<textarea name="message" placeholder="Your Message" required></textarea><br>
 <button class="btn" type="submit">Send Message</button>
 </form>
 <p id="msg"></p>
